@@ -40,8 +40,7 @@ h1,h2,.cond{font-stretch:62%;font-weight:700;text-transform:uppercase;line-heigh
 .marke{text-align:center;padding-top:24px;user-select:none;-webkit-user-select:none}
 .riese{font-size:clamp(130px,27vw,330px);line-height:.82}
 .riese i{display:inline-block;width:.17em;height:.17em;border-radius:50%;background:var(--rot);margin-left:.04em}
-.riese .art{font-size:.4em;margin-left:.12em;letter-spacing:0}
-@media (max-width:640px){.riese .art{display:block;margin:.12em 0 0;font-size:.36em;line-height:1}}
+
 .wort{font-stretch:62%;font-weight:700;text-transform:uppercase;font-size:clamp(34px,7vw,84px);line-height:1.15;min-height:1.2em;margin-top:10px;white-space:nowrap}
 button,.zettel,.karte{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 
