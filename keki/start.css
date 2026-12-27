@@ -1,0 +1,22 @@
+@font-face{font-family:Archivo;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(../fonts/archivo-latin-wdth-normal.woff2) format("woff2")}
+body{margin:0;background:#0b0b0b}
+a{color:inherit}a:hover{color:inherit;opacity:.86}
+.kk *{box-sizing:border-box;min-width:0}
+.kk button{font:inherit;color:inherit;cursor:pointer}
+.kk a:focus-visible,.kk button:focus-visible,.kk summary:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+[data-text="1"],[data-text="2"]{left:max(5vw,24px);top:53%;width:44vw}[data-hoch] [data-text="1"],[data-hoch] [data-text="2"]{left:20px;right:20px;top:88px;width:auto;margin:0;text-align:center}[data-hoch] [data-text] img{display:none}
+.kk summary{list-style:none;cursor:pointer}.kk summary::-webkit-details-marker{display:none}
+.kk details[open] summary svg{transform:rotate(45deg)}
+.dot{display:inline-block;width:.17em;height:.17em;border-radius:50%;background:#ff3d5a;margin-left:.05em}
+.gross{margin:0;font-stretch:62%;font-weight:700;text-transform:uppercase;line-height:.9;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){.kk *{animation:none!important}}
+[hidden]{display:none!important}html{scroll-behavior:smooth}
+.umschalt{background:transparent;color:#fff}.umschalt[aria-pressed=true]{background:#ffc828;color:#111}
+.aufgabe svg{opacity:0}.aufgabe[aria-pressed=true]{opacity:.72}.aufgabe[aria-pressed=true]>span:first-child{background:#ff3d5a}.aufgabe[aria-pressed=true] svg{opacity:1}.aufgabe[aria-pressed=true]>span:nth-child(2){text-decoration:line-through}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html[data-lang=de] .t:not([lang=de]),html[data-lang=en] .t:not([lang=en]){display:none!important}
+.sprache{padding:11px clamp(6px,1.5vw,12px);border:0;background:none;font-weight:600!important}.sprache:hover{opacity:.86}.sprache.unten{padding:10px 0;font-weight:400!important}
+@media (max-width:600px){.sprache:not(.unten){display:none}}
+header a,header button{white-space:nowrap}#fragen{scroll-margin-top:96px}
+@media (max-width:600px){#todo,#notes{padding-top:96px!important}}
+@media (max-width:360px){header>div{padding-left:14px!important}header nav{font-size:14px!important}header nav a{padding-inline:6px!important}header nav a:last-child{padding-inline:12px!important}}
