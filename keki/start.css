@@ -20,3 +20,4 @@ html[data-lang=de] .t:not([lang=de]),html[data-lang=en] .t:not([lang=en]){displa
 header a,header button{white-space:nowrap}#fragen{scroll-margin-top:96px}
 @media (max-width:600px){#todo,#notes{padding-top:96px!important}}
 @media (max-width:360px){header>div{padding-left:14px!important}header nav{font-size:14px!important}header nav a{padding-inline:6px!important}header nav a:last-child{padding-inline:12px!important}}
+@media (min-width:601px) and (max-aspect-ratio:1/1){[data-text="0"] h1{font-size:min(18vw,15vh)!important}[data-text="0"] p{font-size:clamp(20px,2.9vw,28px)!important;text-wrap:balance}[data-text="3"]{font-size:min(12vw,11vh)!important}}

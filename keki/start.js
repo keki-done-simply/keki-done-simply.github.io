@@ -62,12 +62,14 @@ function buehne(spur, laeuft) {
     const kommt = ruhig.matches ? 1 : rein, wippe = (n) => an ? Math.sin(zeit / 1700 + n) * 7 * s : 0;
     // Laptop beginnt nie über der Überschrift, auch in niedrigen Fenstern
     const L = bei(p, W.laptop), oben = H * (.5 + L[1]) - 655 * L[6] * s, frei = u0 * (1 - klemm(p / .1)) + u3 * klemm((p - .1) / .08);
-    const tief = Math.max(0, frei + 18 - oben) * (1 - klemm((p - .3) / .08));
-    setze(laptop, L, s, 0, tief + (1 - a) * 60, (1 - a) * -24);
+    // Tablet hochkant: Geräte rücken nach oben, damit zwischen Überschrift und Laptop keine große Lücke bleibt (nur am Anfang)
+    const hub = h && B > 600 ? Math.max(0, H * (.5 + W.laptop[0][2]) - 655 * W.laptop[0][7] * s - u0 - 40) / 2 * (1 - weich(klemm(p / .16))) : 0;
+    const tief = Math.max(0, frei + 18 - oben + hub) * (1 - klemm((p - .3) / .08));
+    setze(laptop, L, s, 0, tief - hub + (1 - a) * 60, (1 - a) * -24);
     deckel.style.transform = 'rotateX(' + (5 - 93 * (1 - a)) + 'deg)';
-    setze(handy, bei(p, W.handy), s, (1 - kommt) * B * .35, wippe(0), (1 - kommt) * -120);
+    setze(handy, bei(p, W.handy), s, (1 - kommt) * B * .35, wippe(0) - hub, (1 - kommt) * -120);
     tablet.style.visibility = p > .165 && p < .6 ? 'hidden' : 'visible';
-    setze(tablet, bei(p, W.tablet), s, (kommt - 1) * B * .35, wippe(2), (1 - kommt) * 120);
+    setze(tablet, bei(p, W.tablet), s, (kommt - 1) * B * .35, wippe(2) - hub, (1 - kommt) * 120);
     welt.style.transform = 'rotateX(' + -zy * 4 + 'deg) rotateY(' + zx * 6 + 'deg)';
     b.style.background = 'rgb(' + bei(p, farben).map(Math.round).join(',') + ')';
     const z0 = 1 - klemm((p - .03) / .09);
